@@ -1,12 +1,31 @@
-- 👋 Hi, I’m @CHIZI18
-- 👀 I’m interested in ... ROBOTICS 
-- 🌱 I’m currently learning ... PYTHON 
-- 💞️ I’m looking to collaborate on ... ROBOTICS AND SOFTWARE PROJECTS
-- 📫 How to reach me ... MY PROFILE 
-- 😄 Pronouns: ... I AM A CHILD OF GOD O
-- ⚡ Fun fact: ... KNOWLEDGE IS POWER 
+# Hi, I'm Elewa Chizi Prince 👋
 
-<!---
-CHIZI18/CHIZI18 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Robotics and AI enthusiast focused on autonomous systems, computer vision, ROS 2, and intelligent robotic control.
+
+## 🚀 Current Interests
+- Robotics Engineering
+- Computer Vision
+- ROS 2 Systems
+- AI for Real-World Applications
+- Autonomous Robots
+
+## 🛠️ Technical Skills
+- Python
+- C++
+- ROS 2 / ROS Noetic
+- OpenCV
+- Arduino / ESP32
+- Gazebo
+- Linux
+
+## 🔬 Featured Projects
+- Computer Vision Fish Monitoring System
+- ROS 2 Controlled Robotic Arm
+- Gas Monitoring System with Cloud Interface
+- RC Rover Platform
+- Sleep Detection System
+- Foot Type Classification System
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/chizi-elewa-282b742a0
+- Email: chizip20@gmail.com

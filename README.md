@@ -8,7 +8,8 @@ I am a Mechanical Engineering undergraduate at the Federal University of Technol
 * 🤖 Interested in autonomous robotics and intelligent mechatronic systems
 * 👁️ Building computer vision systems for real-world applications
 * 🐟 Data & AI Lead at Fishcluster
-* 🏆 Second Place — Hardware Category, ALTAR Robotics Competition 2026
+* 🏆 First Place (team) — Julius Berger Innovation Challenge 2026, with ALTAR
+* 🥈 Second Place (team) — Hack4FUTO Hardware Challenge
 * 🔬 Preparing for research-based graduate study in Robotics and AI
 * 📍 Nigeria
 
@@ -33,9 +34,11 @@ I am a Mechanical Engineering undergraduate at the Federal University of Technol
 
 ### ALTAR AI Multi-Robot System
 
-Developed a multi-robot perception and control system using Raspberry Pi 5, Hailo edge-AI acceleration, ESP32-CAM video streaming, object detection, and mecanum-wheel control.
+A team project: a multi-robot perception and control system using Raspberry Pi 5, Hailo edge-AI acceleration, ESP32-CAM video streaming, object detection, and mecanum-wheel control.
 
-**Achievement:** Second Place in the Hardware Category at the ALTAR Robotics Competition 2026.
+**My role:** I was responsible for the AI and the Raspberry Pi, and helped with the embedded systems, electronics, hardware and assembly.
+
+**Achievement:** First Place, Julius Berger Innovation Challenge 2026 (team).
 
 ### AI Foot Type Detection System
 
